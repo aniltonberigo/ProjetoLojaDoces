@@ -1,9 +1,9 @@
 import readline from "readline-sync";
 
-let num1 = parseFloat(readline.question("Digite o primeiro numero"));
-let num2 = parseFloat(readline.question("Digite o segundo nmero"));
+let num1 = parseFloat(readline.question("Digite o primeiro numero: "));
+let num2 = parseFloat(readline.question("Digite o segundo nmero: "));
 
-let soma = num1 = num2;
+let soma = num1 + num2;
 let subtracao = num1 - num2;
 let multiplicacao = num1 * num2;
 let divisao = num1 / num2;
